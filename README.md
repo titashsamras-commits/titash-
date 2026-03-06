@@ -761,7 +761,7 @@ Add these in the nav:
 <a href="#order">Order</a>
 <a href="#reservation">Reservation</a>
 
-
+thank you
 
 
 
