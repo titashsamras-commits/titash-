@@ -230,7 +230,7 @@
           <span class="pill">Open today • Dine-in • Takeaway • Delivery</span>
           <h1>Fresh Coffee. Hot Snacks. Good Vibes.</h1>
           <p>
-            Your go-to cafe for coffee, tea, momos, pizza, wraps, fries, nuggets, crispy chicken, and desserts—made fresh and served fast.
+            
           </p>
 
           <div class="heroActions">
@@ -418,11 +418,7 @@
     </div>
   </section>
 
-  <!-- Contact -->
-  <section class="section" id="contact">
-    <div class="container">
-      <h2>Contact</h2>
-      <p class="lead">Call/WhatsApp to order, or send a message.</p>
+ 
 
       <div class="grid contactGrid" style="margin-top:18px">
         <div class="card contactCard">
@@ -536,8 +532,6 @@
   </script>
 </body>
 </html>
-If you send your cafe name, phone/WhatsApp, address, hours, Instagram, I’ll fill the placeholders and also add a price-ready menu (with your exact items and prices).*__
-
 
 
 
